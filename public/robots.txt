@@ -1,3 +1,146 @@
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
 User-agent: *
-Disallow:
-Sitemap: https://sergl.ru/sitemap.xml
+
+Disallow: /categories/
+
+Disallow: /posts/
+
+Disallow: /
+
+Disallow: /posts/broshennyi-kurs/
+
+Disallow: /thoughts/
+
+Disallow: /psy/
+
+Disallow: /posts/uslyshat-sebya/
+
+Disallow: /posts/vnimanie-energija/
+
+Disallow: /posts/uchastie-v-tainstve/
+
+Disallow: /posts/sostradanie-k-sobstvennym-roditelyam/
+
+Disallow: /posts/terapiya-dlya-radosti/
+
+Disallow: /posts/o-pohvale-polze-sistemi-i-umenii-rasslablyatsa/
+
+Disallow: /posts/more-informacii-kniga-film/
+
+Disallow: /posts/o-velosipednyh-kolyosah/
+
+Disallow: /posts/besedy-o-rozhdestve-hristovom-shmeman/
+
+Disallow: /podcast/
+
+Disallow: /posts/besedy-na-noviy-god-shmeman/
+
+Disallow: /posts/uprazdnenie-smerti-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/bog-nasha-edinstvennaya-nadezhda-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/ob-ispytaniyah-i-strastyah-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/o-chudesah-v-czerkvi-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/pomysly-v-nashej-zhizni-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/otkrytoe-serdcze-czerkvi-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/o-narkotikah-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/the-magicians-elephant/
+
+Disallow: /to-watch/
+
+Disallow: /posts/bol-v-nashej-zhizni-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/the-echo/
+
+Disallow: /my-music/
+
+Disallow: /posts/space-journey/
+
+Disallow: /posts/czel-czeli-i-nepopadanie-v-czel-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/bolezni-serdcza-chast-2-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/bolezni-serdcza-chast-1-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/semya-lechebnicza-strastej-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/velikoe-imya-zhenshhiny-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/garmonichnye-otnosheniya-mezhdu-muzhem-i-zhenoj-mitropolit-limasolskij-afanasij/
+
+Disallow: /life/
+
+Disallow: /posts/za-gorodom-u-ozera/
+
+Disallow: /posts/naznachenie-czerkvi-mitropolit-limasolskij-afanasij/
+
+Disallow: /posts/polyana-na-beregu-reki/
+
+Disallow: /posts/spirit-of-the-church/
+
+Disallow: /posts/why/
+
+Disallow: /posts/kniga-velikii-post-i-obschestvo-potreblenija/
+
+Disallow: /posts/malenkij-nikolya/
+
+Disallow: /posts/orion/
+
+Disallow: /to-listen/
+
+Disallow: /posts/layers-of-life/
+
+Disallow: /posts/malchik-krot-lis-i-kon/
+
+Disallow: /posts/music-for-thinking/
+
+Disallow: /posts/two-sides-of-forgiveness/
+
+Disallow: /posts/backstage-autumn-mood/
+
+Disallow: /posts/musical-fairytales/
+
+Disallow: /posts/the-sky-is-reflected/
+
+Disallow: /posts/autumn-mood/
+
+Disallow: /posts/why-blog/
+
+Disallow: /posts/evening-mood/
+
+Disallow: /posts/mood-1/
+
+Disallow: /about/
+
+Disallow: /series/
+
+Disallow: /tags/
+
+Disallow: /archives/
+
+Disallow: /search/
